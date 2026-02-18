@@ -1,0 +1,10 @@
+{"id": "Sentence #T1", "tokens": ["I", "live", "in", "New", "Delhi", "."], "labels": ["O", "O", "O", "B-LOC", "I-LOC", "O"]}
+{"id": "Sentence #T2", "tokens": ["She", "travelled", "from", "Mumbai", "to", "Pune", "."], "labels": ["O", "O", "O", "B-LOC", "O", "B-LOC", "O"]}
+{"id": "Sentence #T3", "tokens": ["Heavy", "rain", "reported", "near", "Chennai", "airport", "."], "labels": ["O", "O", "O", "O", "B-LOC", "O", "O"]}
+{"id": "Sentence #T4", "tokens": ["Traffic", "jam", "at", "Connaught", "Place", "Delhi", "."], "labels": ["O", "O", "O", "B-LOC", "I-LOC", "B-LOC", "O"]}
+{"id": "Sentence #T5", "tokens": ["Flood", "warning", "issued", "for", "Kolkata", "."], "labels": ["O", "O", "O", "O", "B-LOC", "O"]}
+{"id": "Sentence #T6", "tokens": ["Tourists", "visited", "Jaipur", "last", "week", "."], "labels": ["O", "O", "B-LOC", "O", "O", "O"]}
+{"id": "Sentence #T7", "tokens": ["Meeting", "held", "in", "Bangalore", "office", "."], "labels": ["O", "O", "O", "B-LOC", "O", "O"]}
+{"id": "Sentence #T8", "tokens": ["He", "shifted", "to", "Hyderabad", "recently", "."], "labels": ["O", "O", "O", "B-LOC", "O", "O"]}
+{"id": "Sentence #T9", "tokens": ["Accident", "reported", "on", "Noida", "Expressway", "."], "labels": ["O", "O", "O", "B-LOC", "I-LOC", "O"]}
+{"id": "Sentence #T10", "tokens": ["Weather", "is", "pleasant", "in", "Shimla", "."], "labels": ["O", "O", "O", "O", "B-LOC", "O"]}
